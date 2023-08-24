@@ -11,6 +11,9 @@
 * Realización de prueba final
 
 ### JAVA SCRIPT
+* Creacion de las bases del E-commerce Básico
+* Creamos archivo HTML y JS con su respectivo codigo
+* Finalizamos detalles del E-commerce
 
 
 ### DISEÑO
