@@ -47,3 +47,13 @@
 * Poner en práctica la idea creativa
 * Desarrollar el diseño de la página web
 * Construir la página web
+
+
+## Seis conceptos básicos de composición en diseño
+
+* **Balance:** El equilibrio es la distribución del peso visual de los elementos de un diseño. Puede ser simétrico, es decir, los elementos se distribuyen de manera uniforme a ambos lados de un eje, o asimétrico, es decir, los elementos tienen pesos visuales diferentes.
+* **Contraste:** El contraste es el uso de la diferencia entre dos elementos para crear énfasis. Puede ser de color, tamaño, forma, textura o cualquier otra propiedad visual.
+* **Alineación:** La alineación es la disposición de los elementos de un diseño en relación con un punto de referencia común. Ayuda a crear una sensación de orden y estructura.
+* **Proximidad:** La proximidad es la relación entre los elementos de un diseño en términos de distancia. Puede utilizarse para crear relaciones de énfasis, jerarquía o agrupación.
+* **Repetición:** La repetición es el uso de un elemento o patrón a lo largo de un diseño. Ayuda a crear una sensación de orden y coherencia.
+* **Marca y espacio:** La marca y el espacio son los elementos vacíos de un diseño. Pueden utilizarse para crear contraste, énfasis o jerarquía.
