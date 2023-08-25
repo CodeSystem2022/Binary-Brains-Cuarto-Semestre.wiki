@@ -17,4 +17,33 @@
 
 
 ### DISEÑO
+# Proceso creativo para el diseño de páginas web
 
+## Preparación
+
+* Investigar y recopilar información sobre el problema o desafío
+* Comprender las necesidades del usuario
+* Investigar diferentes soluciones potenciales
+
+## Incubación
+
+* Reflexionar sobre la información recopilada
+* Generar ideas y soluciones creativas
+* Experimentar con diferentes técnicas y materiales
+
+## Iluminación
+
+* Tener la idea creativa "eureka"
+* Desarrollar la idea creativa
+
+## Evaluación
+
+* Evaluar la idea creativa para determinar su viabilidad y factibilidad
+* Obtener comentarios de otros
+* Analizar los pros y los contras de la idea
+
+## Implementación
+
+* Poner en práctica la idea creativa
+* Desarrollar el diseño de la página web
+* Construir la página web
