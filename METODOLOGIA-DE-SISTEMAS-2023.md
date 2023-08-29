@@ -3,12 +3,12 @@ Descripción de los contenidos de la materia METODOLOGIA DE SISTEMAS divididos p
 ## NODE
 ***Clase 1***
 
-- Instalacion de Node y herramientas utiles de desarrollo
-- Informacion sobre Node
+- Instalación de Node y herramientas útiles de desarrollo
+- Información sobre Node
      - Que es node ?
      - Que puedo hacer con node?
-     - Creacion de servicios REST, creacion de API
-     - Rapido y facil de cofigurar
+     - Creación de servicios REST, creación de API
+     - Rápido y fácil de configurar
 
 
 ***Clase 2***
@@ -18,3 +18,17 @@ Descripción de los contenidos de la materia METODOLOGIA DE SISTEMAS divididos p
 
 ## JAVA
 ***Clase 1***
+- Finalización del sistema de Estudiantes del cuatrimestre pasado
+     - Creación del método estudiante y prueba
+     - Creamos el main -> SistemaEstudiantesApp.java
+     - Creación del Método mostrarMenu()
+     - Creación del Método ejecutarOpciones() -> Parte 1 y 2
+     - Pruebas
+
+***Clase 1***
+- Aplicación de Sistema Estudiantes con Spring Boot
+     - Configuración archivo Spring Boot
+     - Apertura del archivo con Intellij
+     - Configuración de la base de datos en Spring
+     - Quitamos los errores y ejecutamos
+
