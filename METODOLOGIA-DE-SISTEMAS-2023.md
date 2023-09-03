@@ -15,6 +15,9 @@ Descripción de los contenidos de la materia METODOLOGIA DE SISTEMAS divididos p
 - Ejecutamos en terminal
 - Creamos un *hola mundo* y añadimos información sobre Node
 
+***Clase 3***
+- Función flecha con template String
+- Utilizamos el setTimeOut y hacemos pruebas en ejecución
 
 ## JAVA
 ***Clase 1***
