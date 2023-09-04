@@ -69,7 +69,7 @@
 
 ## ****Clase 2****
 ### PYTHON
-####Profundizando en Python con sistemas numéricos
+#### Profundizando en Python con sistemas numéricos
 * Decimal, binario, octal y hexadecimal
 * Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
 * Tipo float como constructor y comienzo de exponencial
