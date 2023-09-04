@@ -77,7 +77,7 @@
 * Valor Infinito Positivo y negativo
 
 ### JAVA SCRIPT
-####E-commerce Básico Parte 02
+#### E-commerce Básico Parte 02
 *  Presentación de la ejecución del e-commerce en la clase en vivo
 * Código de botón de compra
 * Código de carrito
