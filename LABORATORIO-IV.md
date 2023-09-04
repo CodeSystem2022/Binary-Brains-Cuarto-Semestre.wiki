@@ -9,7 +9,7 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 * Realización de prueba final
 
 ***Clase 2***
-### Profundizando en Python con sistemas numéricos
+* Profundizando en Python con sistemas numéricos
 * Decimal, binario, octal y hexadecimal
 * Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
 * Tipo float como constructor y comienzo de exponencial
@@ -23,8 +23,8 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 * Finalizamos detalles del E-commerce
 
 ***Clase 2***
-### E-commerce Básico Parte 02
-*  Presentación de la ejecución del e-commerce en la clase en vivo
+* E-commerce Básico Parte 02
+* Presentación de la ejecución del e-commerce en la clase en vivo
 * Código de botón de compra
 * Código de carrito
 * Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro compañero de clase
