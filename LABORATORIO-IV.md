@@ -1,24 +1,38 @@
-# Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
+Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 
-***
-
-## ****Clase 1****
-### PYTHON
+## PYTHON
+***Clase 1***
 * Creación de diagrama UML para el proyecto "laboratorio_usuarios"
 * Creación de la base de datos
 * Creación y pruebas para Clase UsuarioDAO y menu_app_usuario
 * Se generan las opciones del opciones en el menú
 * Realización de prueba final
 
-### JAVA SCRIPT
+***Clase 2***
+### Profundizando en Python con sistemas numéricos
+* Decimal, binario, octal y hexadecimal
+* Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
+* Tipo float como constructor y comienzo de exponencial
+* Exponencial negativo y positivo
+* Valor Infinito Positivo y negativo
+
+## JAVA SCRIPT
+***Clase 1***
 * Creacion de las bases del E-commerce Básico
 * Creamos archivo HTML y JS con su respectivo codigo
 * Finalizamos detalles del E-commerce
 
+***Clase 2***
+### E-commerce Básico Parte 02
+*  Presentación de la ejecución del e-commerce en la clase en vivo
+* Código de botón de compra
+* Código de carrito
+* Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro compañero de clase
 
-### DISEÑO: Proceso creativo para el diseño de páginas web
 
-#### Preparación
+## DISEÑO: Proceso creativo para el diseño de páginas web
+***Clase 1***
+### Preparación
 - Investigar, recopilar información y comprender las necesidades del usuario.
 - Explorar soluciones potenciales para el problema o desafío.
 
@@ -65,20 +79,3 @@
 #### Tipos de brief: Adaptados a necesidades específicas
 - Brief creativo, publicitario, de comunicación, de diseño, de programación, de negocio.
 - Análisis y aclaraciones son fundamentales al recibir un brief.
-
-
-## ****Clase 2****
-### PYTHON
-#### Profundizando en Python con sistemas numéricos
-* Decimal, binario, octal y hexadecimal
-* Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
-* Tipo float como constructor y comienzo de exponencial
-* Exponencial negativo y positivo
-* Valor Infinito Positivo y negativo
-
-### JAVA SCRIPT
-#### E-commerce Básico Parte 02
-*  Presentación de la ejecución del e-commerce en la clase en vivo
-* Código de botón de compra
-* Código de carrito
-* Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro compañero de clase
