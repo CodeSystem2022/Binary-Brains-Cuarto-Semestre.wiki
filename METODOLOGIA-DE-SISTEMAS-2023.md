@@ -35,3 +35,13 @@ Descripción de los contenidos de la materia METODOLOGIA DE SISTEMAS divididos p
      - Configuración de la base de datos en Spring
      - Quitamos los errores y ejecutamos
 
+***clase 2***
+-Creamos paquetes modelo
+       *creamos la clase Estudiante
+-creamos paquete repositorio
+       *Creamos la clase EstudianteRepositorio
+-creamos paquete servicio
+       *creamos la clase EstudianteAplicacion
+
+
+
