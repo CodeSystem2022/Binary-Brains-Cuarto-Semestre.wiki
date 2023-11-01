@@ -127,38 +127,139 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 - 10.6 Creamos los archivos de main.py y charts.py
 - 10.7 Configuramos el main.py y ejecutamos
 - 10.8 Ahora vamos a ver algo de Docker por Francisco Rodeles
+## JAVASCRIPT
 
-
-## JAVA SCRIPT
 ***Clase 1***
-* Creacion de las bases del E-commerce Básico
-* Creamos archivo HTML y JS con su respectivo codigo
-* Finalizamos detalles del E-commerce
+
+- Creación de las bases del E-commerce Básico
+- Creamamos archivo HTML y JS con su respectivo código
+- Finalización de detalles del E-commerce
 
 ***Clase 2***
-* E-commerce Básico Parte 02
-* Presentación de la ejecución del e-commerce en la clase en vivo
-* Código de botón de compra
-* Código de carrito
-* Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro compañero de clase
+
+- E-commerce Básico Parte 02
+- Presentación de la ejecución del e-commerce en la clase en vivo
+- Código de botón de compra
+- Código de carrito
+- Avanzamos con el modal del carrito en el header
+  - Parte 1 y 2 continúa nuestro compañero de clase
 
 ***Clase 3***
 
+- Clase 03 E-commerce Básico Parte 03
+- 3.1 Avanzamos en el Body
+- 3.2 Ahora vamos al Footer
+- 3.3 Configuramos las cantidades de productos
+- 3.4 Botones de suma y resta de productos
+- 3.5 Calcular el total de la compra
+- 3.6 Eliminar productos del modal
+  - Parte 1 y 2
+
 ***Clase 4***
+
+- Clase 04 E-commerce Básico Parte 04
+- 4.1 Contador de productos en el botón del carrito
+- 4.2 Comenzamos con el método de pago
+  - Parte 2: Creamos el archivo server.js pegar código de GitHub
+  - Parte 3: Instalación = npm i express cors mercadopago
+  - Parte 4: Integrar mercado pago desde el frontend
+  - Parte 5: Botón de mercado pago
+  - Parte 6: Ingresar token y public_key
+  - Parte 7: Probamos los pagos
+  - Parte 8: Cuentas de prueba
 
 ***Clase 5***
 
+- Clase 05 Proyecto con stack PERN por Daniel Guerrero -> Parte 1
+  - EL STACK ES -> PERN => PostgreSQL, Express, Node, React
+- 5.1 Introducción al proyecto
+  - Parte 1 y 2
+- 5.2 Instalación de dependencias para producción
+  - npm init -y
+  - npm i express cookie-parser cors morgan pg zod md5 jsonwebtoken express-promise-router
+- 5.3 Instalación de dependencias para desarrollo
+  - npm i nodemon eslint -D
+- 5.4 Creación de las carpetas para el backend
+- 5.5 Creación de la carpeta para la base de datos
+- 5.6 Creación del servidor de Express
+- 5.7 Lanzamiento del servidor
+  - Parte 1 y 2
+- 5.8 Añadiendo cosas al servidor
+  - Parte 1, 2 y 3
+
 ***Clase 6***
+
+- Clase 06 Proyecto con stack PERN por Daniel Guerrero -> Parte 2
+- FUNCIONALIDADES CRUD
+- 6.1 Conexión con la base de datos
+- 6.2 Comenzamos con la conexión de crearTareas
+  - Parte 1: Aseguramos que lo que viene del front o el cliente funcione
+  - Parte 2: Se crea la base de datos y la tabla => se configura el archivo db.js
+  - Parte 3: Pruebas y manejo de errores
+  - Parte 4: Utilización de Returning => para que devuelva una respuesta
+- 6.3 Método para listarTareas -> en plural
+- 6.4 Método para obtener tarea -> listarTarea => ahora en singular
+- 6.5 Método eliminarTarea
+- 6.6 Método actualizarTarea
 
 ***Clase 7***
 
+- Clase 07 Proyecto con stack PERN por Daniel Guerrero -> Parte 3
+- Registro y Autenticación de Usuarios
+- 7.1 Registro -> Archivo auth.routes.js => signup
+  - Parte 1: Configurando signup
+  - Parte 2: Probando y testeando
+  - Parte 3: Reparando errores
+- 7.2 Utilización de bcrypt para proteger el password
+  - Instalar -> npm i bcrypt
+- 7.3 Creación del token -> conectando con el frontend
+- 7.4 Cookies -> Guardar el token en una cookie
+- 7.5 Creación de un middleware -> auth.middleware.js
+
 ***Clase 8***
+
+- Clase 08 Proyecto con stack PERN por Daniel Guerrero -> Parte 4
+- 8.1 Inicio de sesión -> signin
+- 8.2 Cierre de sesión -> signout
+- 8.3 Relacionamos las tareas con el usuario
+  - Se utiliza el md5 para el avatar
+- 8.4 Configuración frontend
+  - Inicio y creación de rutas
+- 8.5 Formulario de registro
 
 ***Clase 9***
 
+- Clase 09 Proyecto con stack PERN por Daniel Guerrero -> Parte 5
+- 9.1 Terminando con el backend
+  - Parte 1: Post de Registro           
+  - Parte 2: Formulario Login      
+  - Parte 3: Post Login y Context      
+  - Parte 4: Mejora de Login y Registro
+  - Parte 5: Back end Errors         
+- 9.2 Vamos ahora con el frontend
+  - Parte 1: Front end Errors        
+  - Parte 2: Navbar        
+  - Parte 3: Protected Routes       
+  - Parte 4: Formulario de Tareas       
+  - Parte 5: Listar, Componente y Eliminar tarea       
+- 9.3 Continuamos ya para terminar
+  - Parte 1: Tareas Contexts         
+  - Parte 2: Editar tareas        
+  - Parte 3: Actualizar tareas     
+- 9.4 Experiencia de usuario
+- 9.5 Preparación para producción
+- 9.6 Deploy con Railway y Fin del Proyecto
+
 ***Clase 10***
 
+- Clase 10 Proyecto con Firebase-react por Tamara Paccini y Osman Herrera -> Parte 1
+  - 10.1 Introducción by Osman
+  - 10.2 Vite, configuración Router, Context, API y Ruta protegida by Tamara
+  - 10.3 Auth con Email y Contraseña -> Login & Register by Tamara
+
 ***Clase 11***
+
+
 
 
 ## DISEÑO: Proceso creativo para el diseño de páginas web
