@@ -110,23 +110,34 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 - 10.4 Instalación global de matplotlib
 - 10.5 Instalación del entorno virtual con los paquetes necesarios
   - Aquí están los comandos para eliminar errores:
-  - # Crear entorno virtual con el nombre venv
+
+  - ***Crear entorno virtual con el nombre venv***
+
     python3 -m venv venv
-  - # Activar entorno virtual
+
+  - ***Activar entorno virtual***
+
     source venv/bin/activate
-  - # pip freeze para verificar que no hay nada instalado aún
+
+  - ***pip freeze para verificar que no hay nada instalado aún***
+
     pip3 freeze
-  - # Instalar 
+
+  - *** Instalar ***
+
     Antes de instalar Pillow (se instala con matplotlib), asegúrate de haber instalado las dependencias:
     $ sudo apt-get install python-dev python-setuptools
     $ sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
-  - # pip freeze para verificar lo instalado solo en el entorno virtual
+
+  - *** pip freeze para verificar lo instalado solo en el entorno virtual***
+
     pip3 freeze
     desde aquí vamos a instalar un paquete:
     pip3 install matplotlib + enter
 - 10.6 Creamos los archivos de main.py y charts.py
 - 10.7 Configuramos el main.py y ejecutamos
 - 10.8 Ahora vamos a ver algo de Docker por Francisco Rodeles
+
 ## JAVASCRIPT
 
 ***Clase 1***
