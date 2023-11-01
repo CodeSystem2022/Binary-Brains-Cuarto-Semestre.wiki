@@ -15,15 +15,25 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 * Tipo float como constructor y comienzo de exponencial
 * Exponencial negativo y positivo
 * Valor Infinito Positivo y negativo
+
 ***Clase 3***
+
 ***Clase 4***
+
 ***Clase 5***
+
 ***Clase 6***
+
 ***Clase 7***
+
 ***Clase 8***
+
 ***Clase 9***
+
 ***Clase 10***
+
 ***Clase 11***
+
 
 ## JAVA SCRIPT
 ***Clase 1***
@@ -37,15 +47,25 @@ Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 * Código de botón de compra
 * Código de carrito
 * Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro compañero de clase
+
 ***Clase 3***
+
 ***Clase 4***
+
 ***Clase 5***
+
 ***Clase 6***
+
 ***Clase 7***
+
 ***Clase 8***
+
 ***Clase 9***
+
 ***Clase 10***
+
 ***Clase 11***
+
 
 ## DISEÑO: Proceso creativo para el diseño de páginas web
 ***Clase 1***
