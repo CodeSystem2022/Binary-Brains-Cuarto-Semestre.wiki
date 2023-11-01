@@ -1,38 +1,132 @@
 Descripción de los contenidos de la materia LABORATORIO IV divididos por clase
 
 ## PYTHON
+
 ***Clase 1***
-* Creación de diagrama UML para el proyecto "laboratorio_usuarios"
-* Creación de la base de datos
-* Creación y pruebas para Clase UsuarioDAO y menu_app_usuario
-* Se generan las opciones del opciones en el menú
-* Realización de prueba final
+
+- Creación de diagrama UML para el proyecto "laboratorio_usuarios"
+- Creación de la base de datos
+- Creación y pruebas para Clase UsuarioDAO y menu_app_usuario
+- Se generan las opciones del menú
+- Realización de prueba final
 
 ***Clase 2***
-* Profundizando en Python con sistemas numéricos
-* Decimal, binario, octal y hexadecimal
-* Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
-* Tipo float como constructor y comienzo de exponencial
-* Exponencial negativo y positivo
-* Valor Infinito Positivo y negativo
+
+- Profundizando en Python con sistemas numéricos
+- Decimal, binario, octal y hexadecimal
+- Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
+- Tipo float como constructor y comienzo de exponencial
+- Exponencial negativo y positivo
+- Valor Infinito Positivo y negativo
 
 ***Clase 3***
 
-***Clase 4***
+- Parte 1: Trabajamos con el constructor bool()
+- Parte 2: Utilizamos el tipo str (String)
+- Parte 3: Trabajamos con las Colecciones
+- Parte 4: Sentencia de control if else
+- Parte 5: Terminamos con ciclos
+- 3.1 Concatenación de String
+- 3.2 Clase help()
+  - Parte 1: Consulta con la clase str (String)
+  - Parte 2: Consulta con el módulo math
 
-***Clase 5***
+***Clase 04***
 
-***Clase 6***
+- Cuestionario DISEÑO
 
-***Clase 7***
+***Clase 05***
 
-***Clase 8***
+- Profundizando en String - 18 de Septiembre de 2023.
+- 5.1 Documentación -> doc string
+- 5.2 Dunder doc (__doc__) -> parte 1 y 2
+- 5.3 String inmutables
+- 5.4 Método join para colecciones a cadenas -> Parte 1 y 2
+- 5.5 Método split cadena a lista -> Parte 1 y 2
 
-***Clase 9***
+***Clase 06***
+
+- Profundizando en String -> Parte 2
+- 6.1 Parámetro posicional de tipo String
+- 6.2 Avanzamos desde una tupla
+- 6.3 Uso del método format() -> utilizamos place holder 
+- 6.4 Uso del template literal
+- 6.5 Uso del método print() para dar formato en la salida
+- 6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
+
+***Clase 07***
+
+- Proyecto en Python -> será para analizar el código
+- 7.1 Proyecto en Python by Virginia Castellano -> Presentación
+- 7.2 Abriendo un poco el código y explicando lo que sucede
+  - Acceso al repositorio [GitHub Repository](https://github.com/virginiacastellano/Ecommerce.git)
+
+***Clase 08***
+
+- Python en Entorno Profesional -> Parte 1
+- 8.1 Vamos a entrar en los diferentes enlaces -> leer la información e instalar
+  - Se debe instalar la terminal de Linux en Windows
+  - Activar linux en Windows 10
+  - Guía de instalación en Windows desde Microsoft [Microsoft WSL Installation Guide](https://docs.microsoft.com/en-us/windows/wsl/install)
+  - Introducción a WSL -> lectura y guía de instalación subsistema windows [Microsoft WSL Introduction](https://docs.microsoft.com/en-us/windows/wsl/about)
+
+***Clase 09***
+
+- Python en Entorno Profesional -> Parte 2
+- 9.1 Terminal Linux -> Comandos para iniciar Python Profesional
+- 9.2 Comandos para utilizar e instalar dependencias
+- 9.3 Más instalaciones por hacer y extensiones para VSC
+- 9.4 Configuraciones, instalaciones para solucionar posibles errores
+- 9.5 Cómo se ejecutan desde la terminal los archivos .py
+- 9.6 Creamos el repositorio en GitHub desde la terminal
+  - Recuerda que para crear el repositorio debes utilizar el comando -> git init
+- 9.7 Solucionamos fallas en GitHub
+  - Comandos a agregar
+  - Paso 1: ls -al ~/.ssh
+  - Paso 2: ssh-keygen -t ed25519 -C "tu_correo@mail.com"
+  - Paso 3: Enter file in which to save the key (/root/.ssh/id_ed25519): NO COLOCAR NADA SOLO ENTER
+  - Paso 4: Enter passphrase (empty for no passphrase): password
+  - Paso 5: Enter same passphrase again: password   => ingresamos de nuevo la contraseña
+  - Paso 6: The key fingerprint is: nos genera un código personal con nuestro correo
+  - Paso 7: eval `ssh-agent -s`
+  - Paso 8: ssh-add ~/.ssh/id_ed25519
+  - Paso 9: nos pide el password de nuevo
+  - Paso 10: cat ~/.ssh/id_ed25519.pub
+  - Paso 11: copy and paste en github.perfil Settings => SSH and GPG Keys
+  - Paso 12: New SSH key
+  - Paso 13: Colocar un título
+  - Paso 14: Pegar el código que obtuvimos desde la terminal en Ubuntu => create
+  - Paso 15: ahora hacemos un git push origin master o main => elegir una de las dos
+    - Si elegiste master y era main, va a crear la rama master o viceversa
 
 ***Clase 10***
 
-***Clase 11***
+- Python en Entorno Profesional -> Parte 3
+- 10.1 Configuramos el .gitignore y el README.md
+- 10.2 Creamos la carpeta game con el archivo main.py
+  - El código está en el siguiente [enlace a GitHub](https://github.com/virginiacastellano/Ecommerce/blob/master/game/main.py)
+  - Copy & Paste y luego jugamos
+- 10.3 ¿Qué es pip? -> el gestor de paquetes de Python
+- 10.4 Instalación global de matplotlib
+- 10.5 Instalación del entorno virtual con los paquetes necesarios
+  - Aquí están los comandos para eliminar errores:
+  - # Crear entorno virtual con el nombre venv
+    python3 -m venv venv
+  - # Activar entorno virtual
+    source venv/bin/activate
+  - # pip freeze para verificar que no hay nada instalado aún
+    pip3 freeze
+  - # Instalar 
+    Antes de instalar Pillow (se instala con matplotlib), asegúrate de haber instalado las dependencias:
+    $ sudo apt-get install python-dev python-setuptools
+    $ sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
+  - # pip freeze para verificar lo instalado solo en el entorno virtual
+    pip3 freeze
+    desde aquí vamos a instalar un paquete:
+    pip3 install matplotlib + enter
+- 10.6 Creamos los archivos de main.py y charts.py
+- 10.7 Configuramos el main.py y ejecutamos
+- 10.8 Ahora vamos a ver algo de Docker por Francisco Rodeles
 
 
 ## JAVA SCRIPT
